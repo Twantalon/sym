@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>SYM — Drop</title>
+<meta name="claude:search" content="A full-screen typographic instrument: the screen is an invisible grid of 26 cells, and tapping one of 26 cells drops a lowercase letter that plays a note. Letters fall with physics, pile up, ring when they collide, follow the tilt of the phone and scatter when shaken. Minimal black on white type toy.">
+<style>
+@font-face{font-family:"SYM";src:url(data:font/otf;base64,T1RUTwALAIAAAwAwQ0ZGII+IDA0AAALQAAAY3EdQT1M88zOVAAAbrAAABeZHU1VCuPq49AAAIZQAAAAqT1MvMmlXZLsAAAEgAAAAYGNtYXAADACtAAAChAAAACxoZWFkKhnFKQAAALwAAAA2aGhlYQV6AmUAAAD0AAAAJGhtdHgyVQVYAAAhwAAAAGxtYXhwABtQAAAAARgAAAAGbmFtZQ5ALeAAAAGAAAABBHBvc3QAAwAAAAACsAAAACAAAQAAAAEAAJn0a4JfDzz1AAMD6AAAAADhD37bAAAAAOc/A3L//v9pArYCkgAAAAMAAgABAAAAAAABAAACxP84AAAC+v/+ABcCtgABAAAAAAAAAAAAAAAAAAAAGwAAUAAAGwAAAAQB9gGQAAUAAAKKArsAAACMAooCuwAAAd8AMQECAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAFhYWFgAQABhAHoCxP84AAADNgC5AAAAAQAAAAAB2QKHACAAIAACAAAACABmAAMAAQQJAAEADAAAAAMAAQQJAAIADgAMAAMAAQQJAAMAJgAaAAMAAQQJAAQADAAAAAMAAQQJAAUARABAAAMAAQQJAAYAGgCEAAMAAQQJABAADAAAAAMAAQQJABEADgAMAEMASABBAFIAVABBAFIAZQBnAHUAbABhAHIAMQAuADAAMAAyADsAQwBIAEEAUgBUAEEAUgBlAGcAdQBsAGEAcgBWAGUAcgBzAGkAbwBuACAAMQAuADAAMAAyADsARgBvAG4AdABzAGUAbABmACAATQBhAGsAZQByACAAMwAuADUALgA4AEMASABBAFIAVABBAFIAZQBnAHUAbABhAHIAAAABAAMAAQAAAAwABAAgAAAABAAEAAEAAAB6//8AAABh////oAABAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAEAgABAQEOQ0hBUlRBUmVndWxhcgABAQEf+BsA+BwC+BwD+BgEifsr+Ur5JgX0D4scGNwS9wERAAIBASMpVmVyc2lvbiAxLjAwMjtGb250c2VsZiBNYWtlciAzLjUuOENIQVJUQQAAAQBCGQAbAgABAAQB8gMYBCkFSAZeBy4IqgllCbYKgwr8Cy0MaA1CDkAPZhCFEUESnxN6FEMUzhX9FpsXthg1+KMO+KH/AeKw9/8APW8EFf//10fA///29Q3///buFP8AFM8si/8AJgXyCIv/AN6qKAWL/wBvWJH//7atYv8AJRjf//+ca6mLCP//hAQVi///xD3O//+8H+7///1Ns///pXacCP8ARplYiwX/AAK5Rv8ARplY/wAmBfL/ACCaX/8ATATsiwj/AEL5+Yv/ACYF8v//4h7oi///y4OHCIv//81Pu///0dU0///5p1r//73sIf//9gf6CP//izvc///t6hn//6kV/P//6V2ni///kY2JCIv//+kQ9P8ABL1B///sTrX/AAhqlP//70a9CP8AM1CliwWL///NeZAF/wAaJdX///JaqP8AIE2s///5N8r/ACN9e4sI/wBPq0SL/wAv9wD/ACYF8v8AHA3s/wAkMsYI/wAA5hqLBf8ABz7A///QCQH/ABlbn///6kPB/wAv9v+LCP8AEwL5i/8AC8Q5/wADn2D/AAkK9P8AA59fCIv/ADVpjAX///1GuosF//+MKO//AHS9KxWL///JsFr//9OoYP//uICO//+ePtWLCP//0AIIi///zyLn/wANkG2L/wA+dH8Ii/8ARM0l/wA61R//AAyqU/8ASVKe/wANl2YI/wAn0ib/AAc+wP8AKots/wALvUH/ABhujP8AD2qSCA74vP8BKmpn/wHkJ/YV//+8GPWL///Q7xr//+Ie6P//3LNU///QCQAI///+LNOLBYv/APYymwX//7atYosFi///3W+XBf8AI7VDiwWL//97IvgF///cSr2LBYv//iA+JAX/AElSnosFi/8APY5lBf8AAdMtiwX/ACYF8v//y3yO/wAuI9L//+lkoP8AP2GSiwj/AH68Kov/AEse0v8AX+3+i/8AlkSdCIv/AJuwMP//r26i/wBaiWX//4lor4sI///34iD//lEbPRX//5xyoov//88b7v8ATr4yi/8AaP/qCIv/AGVng/8ALxDl/wBTPLP/AGZGpYsI/wBYtjiL/wAqi2z//7BbtIv//5cAFgiL//+WEwP//9V0lP//si7h//+mXLaLCA74o/8BFVCB/wA2MEUV//+ca6mL///MaaH/AFFwf4v/AGcztwiL/wBnM7f/ADOWX/8AUlaZ/wBjlFeLCP8ARplYi/8ALF6Z///ZE/T/AAreIP//wKVnCP8ASji4iwX//++2Tf8AY41e//+2rWL/AD9hkv//kY2Jiwj//9iBh4v//9zrHP//9uAh///htk////A6yQiL///WdpIF///JCQKLBf//1XSU///TCAH//+gO9v//wCfli///uQUJCIv//3g44/8AVuML//+RlIL/AItmfYsI/wB0xCSL/wBJUp7/AEEtxf8ACfgH/wBwPqoI//+3k3uLBf//+a5T//+3k3v//9K7Tv//1I56//+z9BuLCA74u/8B4D5q/wIFxFIVi/8Ahr4mBf//tq1iiwWL//8Ks38F///+M82LBf//4h7o/wAsV6D//81Pu/8AIJpf//+97CGLCP//jCH1i///pmOv//+ldpyL//9kT9AIi///abtj/wBPpEz//6ASAv8Af6JDiwj/AEIT34v/ACtxhf8AGVSm/wAjTKz/AC1Esgj/AAHMM4sFi///xvcVBf8ASVKeiwWL/wGRiCYF///eJOKLBYv/AG7v+QX//0ijgv/+L4XZFf//pmOui///0rtO/wBN0R+L/wBp7P0Ii/8AaP/q/wAtRLL/AE+kTP8AWK8/iwj/AGDbEYv/ADR8ef//s/sUi///k2C2CIv//5YTA///06hg//+yLuH//5fmL4sIDviv/wEVUIH/ADYwRRX//6HeNYv//8xiqP8ASGWM///6lGz/AF8H5Qj/AWoQposFi/8AmtEP//+04S7/AGyfSv//c6xwiwj//3ryKYv//6dJyP//kY2Ji///eDjjCIv//3g44/8AU0Or//+RlIL/AI8F3YsI/wBp7P2L/wBJUp7/ADkI6/8AFbVH/wBkc3gI//+4gI6LBf//77ZN///ApWf//9K7Tv//32ya//+8H+6LCP//+3qG/wF07sUV/wBUML6L/wAv9v///8b3Ff8ABIV6//+ivVYI//+rnnOLBYv//+dgpAX//5EQB4sFi/8AGJ9cBf//qctGiwX/AAreIP8AVRbY/wAvEOX/AEE0vv8AVuMLiwgO96//AOjh9f8CUpNzFf8ABz7Ai/8AA59gi/8ADKpT////GeYIi/8APnR/Bf//9gf6/wAA5hr///Q7x/8AAO0T///wnGeLCP//sifoi///0dU0///jC/qL//+vbqIIi///tNo1Bf//v7hViwWL///ERMgF/wBAR6uLBYv//wlW3AX/ACRHsYsFi///Xma6Bf8AJQruiwWL/wGYO3EF/wBW4wuLBYv/ADu7OAX//6kc9YsFi/8AR4ZrBYv/ACYF8v8AES/N/wALvUD/AC8Q5YsIDvis/wGwI47/AWyqixWL/wBsn0oF///atlGLBYv//8REyAX///4zzYsF///gUrT/ACxemP//1I56/wAaQbn//7wY9YsI//+TYLaL//+kl3v//6rpKIv//25A3QiL//95Hvz/AFNDq///nyTv/wB5UJeLCP8AQvn5i/8AJR/Y/wAcDe3/ACJfmv8ALFefCP8AAcwziwWL//+97CEFi///roiI///QCQH//9kT9P//qgMOiwj//7eTe4v//88i5/8AE+Ia///4wUD/ADOdWAj//7wf7osF/wAIJNn//69uov8ARM0l///PIuf/AHlJnosI/wB8AuSL/wBRd3j/ADnvBYv/AHsV0QiL/wFOArkF///b9xCLBf//UgIi//7mh7MV//+pHPWL///R1TT/AEL5+Yv/AGZNnQiL/wBlYIv/ACxXoP8ARMYr/wBX0B2LCP8AY5RXi/8AK3GF///ApWeL//+ZuVsIi///nVHC///dmW7//7ThLv//lEbPiwgO+J7/ASeXO/8B5Cf2Ff//vBj1i///0O8a///j8hP//96Ggf//06FoCP///izTiwWL/wDwxwgF//+2rWKLBYv//XjJugX/AElSnosFi/8BH9fuBYv/AEzx//8ANk+m/wA0fHn/AEo4uIsI/wBCE9+L/wAn2R7//92Zbov//8NergiL//88faoF/wAoCe6LBYv//4FD1gX/ACFIsIsFi/8BSJAtBYv/AGDiCv//xETI/wA1aYv//5433IsIDvdu/wCRUp7/AAVMMxWL/wHT/aMF//+2rWKLBYv//iwCXQX/ACSpT/8CWfGUFYv/AC1EsgX//9tWsYsFi///pX2VBf8ASVKeiwWL/wAtPbkFDvdl/wCScXD/AjIADRWL/wBagmsF//+2rWKLBYv//6V9lQWL//24JFMVi///4FK0///vtk3///Jvk///4FK0iwj///fbJ4v///fbJv8AAOYa///27hT/AAHTLQj///4zzYsFi///xETIBf8AC8Q5///+LNP/AAyqU////izU/wAQUKyLCP8AO7s4i/8AL/34/wAPY5mL/wBW6gQIi/8AxjucBf//21axiwWL/wDShFEF/wAkqU+LBYv/AFoE6QX//7atYosFi//+ENqKBQ74fv8BB9cC/wEw6FoV/wCzOKP/AKhhfAX//6LET4sF//8yfqv//zfxNwWL/wF7R2sF///ZwkWLBYv//zcZEAX//9zrHIsFi//+QbCqBf8ASVKeiwWL/wC7XXwF/wBEzSX/AEE0vgX/AKWoNv//A23GBf8AVfzyiwUO92v/AHPoD/8BnWTHFYv/AO8dsgX//9QX8YsFi//9eMm6Bf8ASVKeiwWL/wGYGJQFDvmO/wInwdz/AeQn9hX//8b3FYv//8fkJ///4h7o///iHuj//8qWdAj///4zzYsF///sFu3/ADZPpv//0rtN/wAc+v///8b3FYsI///FKuGL///ONdT//99lof//4wv6///SwkcI///+LNOLBYv/AEL5+QX//7atYosFi//+LAJdBf8AJzi/iwWL/wCB8vIF/wAiGd+LBYv/AKGEWwWL/wBJUp7/AD9hkv8ANHx5/wA5AfKLCP8AL/b/i/8AIJpf///dmW6L///GEPsIi//+uwg6Bf8ASVKeiwWL/wEjd00Fi/8ASVKe/wA2T6b/ADR8ef8APKhLiwj/AC8X34v/ACblE///3Zlui///xhD7CIv//rsIOgX/AElSnosFi/8BSJAtBYv/AGDiCv//xSrh/wA1aYv//6y8VIsIDvid/wGyeT3/AZ1kxxX//8kr4IsFi/8ANLRBBf//6KFj/wALk2r//+QG//8ABnuD///fSb2LCP//vBj1i///0O8a///j8hP//96Ggf//06FoCP///izTiwWL/wA9jmUF//+2rWKLBYv//iwCXQX/AElSnosFi/8BH9fuBYv/AEzx//8ANk+m/wA0fHn/AEo4uIsI/wBCE9+L/wAn2R7//92Zbov//8NergiL//69wYAF/wBJUp6LBYv/AUiQLQWL/wAfWaD///ki3/8AGkG5///0O8f/ABXmFQgO+L3/ARRCj/8B5Q4PFf//xvcVi///z/sO///tSbr//9rnIf//4N4oCIv//87rHwX//9T3EYsF///lhn///9bfKf//8Wad///NF/OL///IvE8Ii///eDjj/wBW4wv//5GUgv8Ai2Z9iwj/AIxMl4v/AFUW2P8Abmt+i/8Ah8cdCIv/AIfHHf//quko/wBucnf//3OzaYsI////+Qf//lEiNRX//5xrqYv//8xpof8AUXB/i/8AZzO3CIv/AGczt/8AM5Zf/wBSVpn/AGOUV4sI/wBjlFeL/wAysEX//62pZ4v//5jMSQiL//+YzEn//81Pu///ro+B//+ca6mLCA74s/8BIGpn/wHkJ/YV//+8GPWL///Q7xr//+ML+v//3LNU///QAggI///+LNOLBYv/AEIT3wX//7atYosFi///pRv2Bf8AH+UUiwWL//8rOPIF///gGuyLBYv//sVv0AX/AElSnosFi/8AzXpcBf8AAdMtiwX/ACbsDP//zjXU/wAtPbn//+0EAP8AP2GSiwj/AH7DI4v/AEzrBf8AX+3+i/8AlkSdCIv/AJuwMP//raln/wBaiWX//4losIsI///3zTX//lEbPRX//5RGz4v//9dHwP8AUlaZi/8AZWeDCIv/AGVng/8ALxff/wBTPLP/AGY/q4sI/wBYtjiL/wAsXpj//7BbtIv//5cAFgiL//+WEwP//9OhaP//si7h//+mY66LCA74uf8B3J8L/wHZSdYV//+2rWKLBYv//8GLgQX///4zzYsF///fbJr/AC4qzP//0Ogh/wAbJ9P//7wf7osI//+N7imL//+pHPX//6V2nIv//2RP0AiL//9pu2P/AEzx////oBIC/wB+vCqLCP8AQvn5i/8AKots/wAZVKb/ACNMrP8ALUSyCP8AAcwziwWL//8wuXEF/wBJUp6LBYv/ADljkQX//+GTc4sFi/8AfNQTBf8AHmyNiwX//yenhf8AEAP4Ff//pmOui///1W2b/wBN0R+L/wBp7P0Ii/8AaP/q/wAqi2z/AE+kTP8AWLY3iwj/AGZNnYv/AC4j0///s/sUi///k2C2CIv//5YTA///2C3a//+yLuH//5RGz4sIDvfo/wEbflb/Ad61aRX//8GLgYv//88b7v//2foO///j8hP//9K7Tgj///4zzYsFi/8ATdgYBf//2Em+iwWL///ArGEF///eapyLBYv//mtc9QX/AElLpYsFi/8BA8oBBYv/AFfQHv8AP1qZ/wA2T6X/AEhshYsI/wAOdoeL/wAHRbn///8Z5v8ACtcm///8YKAI/wACuUaLBYv/AEaZWAX///b1Df8AA59g///4wUD/AAHMM///8mibiwgO+H//ATuUNf8BDojAFf//iG2riwWL/wAbyDIF///cl3D/AAtwjf//7KJh/wAPsE2L/wAg5xIIi/8AJRjf/wAbJ9P/AB3hGf8AQvn4iwj/AEW6OIv/ACF5f///5N8m/wAHPsD//8Jqogj/AEsly4sF///1IeD/AFtvfv//xvcV/wA3Nb///4wh9YsI//+TYLaL///EPc7//81WtIv//7Ig7wiL//+ZuVv/AFJdkf//7P0H/wBcVZj//+z9Bgj/AFX88v//7eoZ/wAkOb////Jom4v//8t8jgiL///Ujnr//+BStP//3oaB//+zDgGLCP//ukzCi///ybBa/wAWm2D///YH+v8AUXd4CP//tOEuiwX/AAc+wP//lwcO/wBHf3L//8NXtf8AgIhdiwj/AGu5MYv/AEzrBf8AL/b/i/8AXiHLCIv/AFiFaf//ys48/wAdzC7//7jUO/8AEmKaCA73xP8BCLUb/wGdh6QVi/8AO7s4Bf//pX2ViwWL/wA8W5gF///c5COLBYv/AFc2uAX//9nJP4sFi///bHSpBf//vB/uiwWL///ERMgF/wBD4BKLBYv//r+NswWL//+97CH/ACt4fv//55F0/wA7uziLCP8AFbVGi/8AE+kT/wACuUb/ABE2xf8AA5hnCIv/AD9amQX///1GuosF///31C7///1Guv//771G///8Z5n///F7h4sI///iHuiL///u0DP/AArXJov/ACChWAiL/wEwIaAF/wBagmuLBQ74kP8Buc3m/wG0hKIVi/8AJMUzBf//tq1iiwWL//7gKBIFi///tcdI///QAgj//8fkJ///tc5Biwj//73sIYv//9kT9f8AI0ysi/8APKFSCIv/AUI+gAX//7a0W4sFi//+u/VNBYv//58k7/8APY5l///GEPv/AF/t/osI/wBD4BKL/wAn2R7/AB3hGP8AIYB5/wAtPbkI/wABzDOLBYv//7+/TgX/AElSnosFi/8BCTWUBf//5hjtiwWL/wCmAtsF/wAZ5xOLBQ74aP8BbKkS/wHZSdYV//+dUcL//tcdHwX///Jvk///10DH///uyTv//8YQ+4uLCP///jPNiwWLi///7tAz/wA5COv///Jom/8AKaVSCP//nyTv/wEo4uEF//+xOtWLBf8Ao9wC//4sAl0F/wAq+vyLBYv/ACfnEQX/ADTXHosF/wCZ/+H/AawWkgUO+V//AmIUdf8B2UnWFf//qRz1//7fOwAF///0O8f//9kT9P//8YKA///CeJSLiwj///4zzYsFi4v///NVrf8APKhL///2B/r/ACX++Qj//7P7FP8BIpEzBf//2RP0iwWL///NnG4F///MVLaLBf//vucm//8P0l8F///2DvP//9rnIf//8m+T///CcZuLiwj///4zzYsFi4v///GCgP8APY5l///1IeD/ACblEwj//62ib/8BIMUABf//sTrViwX/AJRxcP/+LAJdBf8ATAvliwX/AE7FK/8BG1J0Bf8ACtcm/wAm7Az/AAyqU/8AOtUfi4sI/wABzDOLBYuL/wALyzP//8Uq4f8ACtcm///ZE/QI/wBN2Bj//uStjAX/AEsly4sF/wCY9ur/AdP9owUO+IL/AYLmz/8Ad7ivFf//1LhRiwWL/wA8APMF///G9xX/AE8K5QX/AJnj/P8A1oVPBf//r26iiwX//4wo7///VdJQBf///izTiwX//5Cnb/8Aqi2wBf//qukoiwX/AJuwMP//IU7eBf//T4Cj//8Ks38F/wBSXZGLBf8Ah8cd/wDI9OIF/wAB0y2LBf8AioBk//83Cx4F/wBV/PKLBQ74gP8BgzGF/wHZSdYV//+VLOn//tyIswX///GCgP//2RP0///vtk3//8uDh4uLCP///jPNiwWLi///7sk7/wA0g3L///GJef8AJuUTCP//kY2J/wEjd00F//+wVLyLBf8AdjWy//7aOAQF/wAlgXeLBYv//6LETwX/ABsg2v//vJZ3Bf//7eoZ///R3C4F///t4yH//9K7Tv//6yna///0O8f//+E4zosI///nmG2L///wlW3/AASFev//9g7z/wAFa5MI///8WaeLBYv//77SOwX/ABPpE///99sn/wASHOD///4zzf8AHBTliwj/ADkI64v/ACQyxv8AE+Ia/wAl/vr/AGDiCgj/AMgOyf8B+fycBf//si7hiwUO+Fb/AIUoxP8ASEYrFYv/AAK5RgX/AQzb7f8BYtjfBYv/ACtxhgX//3OefosFi///4PoMBf//Vv4kiwWL/wAfBfQF///ZyT+LBYv//7+4VQX/APVMgYsFi////U2zBf/++0js//6o61sFi///xhD7Bf8BdPW+iwWL/wBC+fkFDgABAAAACgAkADIAAkRGTFQADmxhdG4ADgAEAAAAAP//AAEAAAABa2VybgAIAAAAAQAAAAEABAACAAAAAgAKAawAAQAuAAQAAAASAFYAdACKAJQAqgDIANYA5AD+AQgBEgEYATIBQAFSAVgBbgGMAAEAEgAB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) format("opentype");font-display:block}
+:root{--bg:#FFFFFF;--ink:#000;--mute:#767676;--tissue:#1F3BFF;--line:#E6E6E6;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:var(--bg)}
+body{color:var(--ink);font-family:"SYM","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#stage{position:fixed;inset:0;background:var(--bg);overflow:hidden}
+@media (min-width:600px) and (orientation:landscape) and (hover:hover) and (pointer:fine){html,body{background:#F2F2F2}#stage{left:50%;right:auto;width:min(430px,46vh);transform:translateX(-50%)}}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+.top{position:absolute;left:0;right:0;top:0;font-size:15px;color:var(--mute);display:flex;justify-content:flex-end;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 18px 0;z-index:2;pointer-events:none}
+.top button{pointer-events:auto;font:inherit;font-size:15px;font-weight:700;letter-spacing:.02em;color:var(--ink);background:transparent;border:0;padding:8px 0 8px 16px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="c"></canvas>
+<div class="top"><button id="clear">CLEAR</button></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script>
+{
+const HULLS={"a": [[0.05, -0.1266], [0.0632, -0.0672], [0.1145, -0.0167], [0.2084, 0.0037], [0.4456, -0.0008], [0.4854, -0.008], [0.4854, -0.0615], [0.4296, -0.3722], [0.3838, -0.4499], [0.329, -0.4748], [0.2165, -0.4792], [0.1472, -0.4561], [0.101, -0.4138], [0.0773, -0.3567]], "b": [[0.073, -0.0053], [0.2957, 0.0082], [0.3408, 0.0038], [0.3807, -0.0091], [0.4441, -0.0585], [0.4838, -0.1361], [0.4941, -0.1842], [0.4975, -0.238], [0.4939, -0.2932], [0.4831, -0.3421], [0.4658, -0.3843], [0.4135, -0.4473], [0.1463, -0.6525], [0.073, -0.6525]], "c": [[0.055, -0.1892], [0.0858, -0.1012], [0.1444, -0.0347], [0.2275, 0.0024], [0.319, 0.0044], [0.3893, -0.0191], [0.4405, -0.0646], [0.4773, -0.17], [0.4774, -0.3221], [0.4127, -0.4409], [0.2773, -0.485], [0.1725, -0.4601], [0.0891, -0.3815], [0.0554, -0.2905]], "d": [[0.053, -0.2379], [0.0567, -0.1842], [0.0849, -0.094], [0.1386, -0.03], [0.174, -0.0091], [0.2147, 0.0039], [0.2603, 0.0083], [0.4802, -0.0053], [0.4802, -0.6525], [0.4069, -0.6525], [0.1425, -0.4473], [0.0875, -0.3843], [0.0688, -0.3421], [0.0571, -0.2932]], "e": [[0.0549, -0.1893], [0.0849, -0.1013], [0.1428, -0.0347], [0.2265, 0.0024], [0.3154, 0.0047], [0.433, -0.0561], [0.4882, -0.2216], [0.4743, -0.3281], [0.4331, -0.4114], [0.3656, -0.4657], [0.2728, -0.4851], [0.182, -0.4657], [0.112, -0.4129], [0.0551, -0.2884]], "f": [[0.031, -0.4136], [0.1316, -0.0053], [0.1686, -0.0053], [0.2555, -0.4135], [0.2564, -0.5937], [0.2564, -0.6561], [0.2399, -0.6574], [0.2193, -0.658], [0.1916, -0.6566], [0.1671, -0.6522], [0.1458, -0.6445], [0.1281, -0.6334], [0.114, -0.6185], [0.031, -0.4733]], "g": [[0.05, -0.2533], [0.0645, 0.021], [0.0988, 0.0973], [0.1488, 0.1307], [0.2197, 0.1481], [0.3072, 0.1477], [0.3822, 0.1256], [0.4359, 0.0807], [0.4682, -0.0306], [0.4682, -0.3646], [0.4321, -0.4733], [0.25, -0.4842], [0.139, -0.4496], [0.0847, -0.3904]], "h": [[0.072, -0.0053], [0.1453, -0.0053], [0.4531, -0.0053], [0.4531, -0.3339], [0.4503, -0.3681], [0.4422, -0.3982], [0.429, -0.424], [0.411, -0.4453], [0.1453, -0.6525], [0.072, -0.6525]], "i": [[0.072, -0.0053], [0.1453, -0.0053], [0.1453, -0.6072], [0.1087, -0.6525], [0.072, -0.6525]], "j": [[-0.002, 0.1241], [0.0167, 0.1266], [0.0387, 0.1278], [0.0605, 0.1269], [0.0808, 0.124], [0.0991, 0.1183], [0.115, 0.1092], [0.1281, 0.096], [0.138, 0.0781], [0.1443, 0.0548], [0.1465, 0.0255], [0.1464, -0.6525], [0.0731, -0.6525], [-0.002, 0.0644]], "k": [[0.071, -0.0053], [0.4648, -0.0053], [0.4431, -0.4733], [0.1443, -0.6525], [0.1061, -0.6525], [0.071, -0.4516]], "l": [[0.072, -0.0053], [0.1453, -0.0053], [0.1453, -0.4134], [0.1159, -0.6525], [0.072, -0.6525]], "m": [[0.072, -0.0053], [0.6206, -0.0052], [0.6939, -0.0052], [0.6939, -0.3338], [0.6912, -0.3681], [0.6834, -0.3982], [0.6709, -0.4239], [0.6541, -0.4453], [0.6333, -0.4621], [0.6091, -0.4742], [0.5818, -0.4816], [0.5518, -0.4842], [0.2847, -0.4842], [0.072, -0.4733]], "n": [[0.072, -0.0053], [0.4531, -0.0053], [0.4531, -0.3339], [0.4528, -0.3454], [0.4518, -0.3564], [0.4482, -0.3772], [0.4423, -0.3961], [0.4345, -0.4134], [0.3796, -0.4661], [0.3613, -0.4738], [0.3411, -0.4795], [0.3192, -0.483], [0.2956, -0.4842], [0.072, -0.4733]], "o": [[0.054, -0.1893], [0.0848, -0.1013], [0.1434, -0.0347], [0.2265, 0.0024], [0.3263, 0.0024], [0.4093, -0.0347], [0.4674, -0.1013], [0.4977, -0.2884], [0.4674, -0.3764], [0.4093, -0.4429], [0.3263, -0.48], [0.1977, -0.4718], [0.1341, -0.4352], [0.0606, -0.3178]], "p": [[0.063, 0.1449], [0.1363, 0.1449], [0.4058, -0.03], [0.4351, -0.0585], [0.4754, -0.1361], [0.4858, -0.1842], [0.4894, -0.238], [0.4856, -0.2932], [0.4747, -0.3421], [0.4571, -0.3843], [0.4041, -0.4473], [0.3311, -0.48], [0.2884, -0.4842], [0.063, -0.4733]], "q": [[0.053, -0.2379], [0.0566, -0.1842], [0.067, -0.1361], [0.1073, -0.0585], [0.1365, -0.03], [0.4033, 0.1449], [0.4766, 0.1449], [0.4766, -0.4733], [0.254, -0.4842], [0.2126, -0.48], [0.1402, -0.4473], [0.0865, -0.3843], [0.0684, -0.3421], [0.057, -0.2932]], "r": [[0.069, -0.0053], [0.1423, -0.0053], [0.3134, -0.4027], [0.3134, -0.4733], [0.3101, -0.4746], [0.3068, -0.4757], [0.3035, -0.4766], [0.3001, -0.4774], [0.2965, -0.4779], [0.2926, -0.4784], [0.2883, -0.4786], [0.2835, -0.4787], [0.1026, -0.4733], [0.069, -0.4099]], "s": [[0.048, -0.1574], [0.0829, -0.0589], [0.1351, -0.0165], [0.2098, 0.0054], [0.3296, -0.0007], [0.388, -0.0275], [0.4262, -0.0719], [0.4399, -0.1339], [0.421, -0.3366], [0.3684, -0.4442], [0.3133, -0.4732], [0.1988, -0.4809], [0.1362, -0.4631], [0.0716, -0.3826]], "t": [[0.033, -0.4136], [0.1029, -0.0703], [0.1086, -0.0511], [0.1178, -0.0354], [0.1301, -0.0231], [0.1628, -0.0075], [0.2041, -0.0026], [0.2352, -0.0044], [0.2629, -0.0089], [0.2647, -0.4135], [0.2647, -0.4733], [0.1391, -0.6208], [0.1009, -0.6208], [0.033, -0.4733]], "u": [[0.068, -0.1492], [0.0708, -0.1148], [0.0791, -0.0842], [0.0925, -0.0577], [0.1108, -0.0355], [0.1335, -0.0179], [0.1604, -0.005], [0.1912, 0.0029], [0.2255, 0.0055], [0.4418, -0.0053], [0.4418, -0.4365], [0.4418, -0.4733], [0.3685, -0.4733], [0.068, -0.4733]], "v": [[0.027, -0.4733], [0.1909, -0.0053], [0.2338, -0.0053], [0.2867, -0.0452], [0.4407, -0.4733], [0.3647, -0.4733]], "w": [[0.029, -0.4733], [0.1774, -0.0053], [0.5332, -0.0053], [0.6862, -0.4733]], "x": [[0.025, -0.0053], [0.4695, -0.0053], [0.4405, -0.4733], [0.0458, -0.4733]], "y": [[0.026, -0.4733], [0.0676, 0.1396], [0.0824, 0.1445], [0.0976, 0.1476], [0.1337, 0.1495], [0.1542, 0.1484], [0.1729, 0.1449], [0.1903, 0.1381], [0.2065, 0.1274], [0.2218, 0.1122], [0.2364, 0.0918], [0.2507, 0.0656], [0.265, 0.0327], [0.465, -0.4733]], "z": [[0.039, -0.0053], [0.412, -0.0053], [0.412, -0.0723], [0.402, -0.4733], [0.0544, -0.4733], [0.039, -0.0632]]};
+const {Engine,Bodies,Body,Composite,Events,Vertices}=Matter;
+const $=id=>document.getElementById(id);
+const cv=$("c"),ctx=cv.getContext("2d");
+const LETTERS="abcdefghijklmnopqrstuvwxyz".split("");   // cell 1–26
+const STEPS=[0,2,4,5,7,9,11];
+const noteOf=i=>48+Math.floor(i/7)*12+STEPS[i%7];        // C major, from C3 upward
+const MAX=70;
+let W,H,DPR,fs,grid,engine,walls=[],letters=[];
+
+/* ---------- Sound (same voice as the piano) ---------- */
+let ac=null,master=null,recent=0;
+function unlockSilent(){try{
+  const sr=8000,n=sr/2,b=new ArrayBuffer(44+n*2),v=new DataView(b),w=(o,t)=>[...t].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));
+  w(0,"RIFF");v.setUint32(4,36+n*2,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,"data");v.setUint32(40,n*2,true);
+  const el=document.createElement("audio");el.src=URL.createObjectURL(new Blob([b],{type:"audio/wav"}));el.loop=true;el.setAttribute("playsinline","");el.play().catch(()=>{});
+}catch(e){}}
+function audio(){
+  if(ac)return ac;
+  try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+  unlockSilent();
+  ac=new (window.AudioContext||window.webkitAudioContext)();
+  const comp=ac.createDynamicsCompressor();comp.threshold.value=-18;comp.ratio.value=4;
+  master=ac.createGain();master.gain.value=.5;master.connect(comp);comp.connect(ac.destination);
+  return ac;
+}
+function strike(midi,vel=1){
+  if(!ac)return;if(ac.state==="suspended")ac.resume();
+  const t=ac.currentTime,f=440*Math.pow(2,(midi-69)/12),decay=(2.8-(midi-48)/30)*(.4+.6*vel);
+  const out=ac.createGain();out.gain.setValueAtTime(0,t);
+  out.gain.linearRampToValueAtTime(.3*vel,t+.004);out.gain.exponentialRampToValueAtTime(.11*vel,t+.25);out.gain.exponentialRampToValueAtTime(.0008,t+decay);
+  const lp=ac.createBiquadFilter();lp.type="lowpass";lp.frequency.setValueAtTime(Math.min(9000,f*(3+6*vel)),t);lp.frequency.exponentialRampToValueAtTime(Math.max(400,f*2),t+decay*.6);
+  lp.connect(out);out.connect(master);
+  [[1,1,0],[2,.45,3],[3,.22,-4],[4,.12,5]].forEach(([h,g,det])=>{
+    const o=ac.createOscillator(),og=ac.createGain();o.type=h===1?"triangle":"sine";o.frequency.value=f*h;o.detune.value=det+h*h*.6;
+    og.gain.value=g;o.connect(og);og.connect(lp);o.start(t);o.stop(t+decay+.05)});
+}
+
+/* ---------- World ---------- */
+function size(){
+  DPR=Math.min(2,devicePixelRatio||1);const st=$("stage");W=st.clientWidth;H=st.clientHeight;
+  cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
+  // 26 invisible cells: rows with their own number of columns
+  grid=W<=H?[4,4,4,4,4,3,3]:[7,7,6,6];
+  fs=W<=H?Math.min(W/4,H/6)*1.05:Math.min(W/6,H/4)*1.05;
+}
+function makeWalls(){
+  if(walls.length)Composite.remove(engine.world,walls);
+  const t=600;
+  walls=[Bodies.rectangle(W/2,H+t/2,W*4,t,{isStatic:true,friction:.8}),
+         Bodies.rectangle(W/2,-t/2-H,W*4,t,{isStatic:true}),
+         Bodies.rectangle(-t/2,0,t,H*4,{isStatic:true}),
+         Bodies.rectangle(W+t/2,0,t,H*4,{isStatic:true})];
+  Composite.add(engine.world,walls);
+}
+function init(){
+  engine=Engine.create();engine.gravity.y=1;engine.positionIterations=8;engine.velocityIterations=6;
+  makeWalls();
+  Events.on(engine,"collisionStart",e=>{
+    const now=performance.now();
+    e.pairs.forEach(p=>{
+      [p.bodyA,p.bodyB].forEach(b=>{
+        if(!b.glyph)return;
+        const s=b.speed;if(s<3.5||now-b.lastHit<140||recent>6)return;
+        b.lastHit=now;recent++;setTimeout(()=>recent--,120);
+        strike(b.glyph.note,Math.min(.55,s/30));
+      });
+    });
+  });
+}
+
+/* ---------- Letters ---------- */
+function drop(i,x,y){
+  const ch=LETTERS[i];
+  const verts=HULLS[ch].map(([a,b])=>({x:a*fs,y:b*fs}));
+  const c=Vertices.centre(verts);
+  const b=Bodies.fromVertices(x,y,[verts],{friction:.5,frictionStatic:.8,restitution:.15,density:.0018});
+  b.glyph={ch,note:noteOf(i),ox:-c.x,oy:-c.y,born:performance.now(),fade:1};b.lastHit=performance.now();
+  Body.setAngle(b,(Math.random()-.5)*.25);
+  Body.setVelocity(b,{x:(Math.random()-.5)*2,y:-1-Math.random()*2});
+  Body.setAngularVelocity(b,(Math.random()-.5)*.05);
+  Composite.add(engine.world,b);letters.push(b);
+  if(letters.length>MAX)letters.find(l=>l.glyph.fade===1).glyph.dying=true;
+}
+
+/* ---------- Input: invisible 24-cell grid ---------- */
+let started=false;
+cv.addEventListener("pointerdown",e=>{
+  e.preventDefault();audio();
+  if(!started){started=true;askMotion()}
+  const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+  const row=Math.min(grid.length-1,Math.floor(py/(H/grid.length)));
+  const n=grid[row],col=Math.min(n-1,Math.floor(px/(W/n)));
+  const i=grid.slice(0,row).reduce((a,b)=>a+b,0)+col;
+  strike(noteOf(i),.9);
+  if(navigator.vibrate)try{navigator.vibrate(6)}catch(_){}
+  drop(i,px,py);
+});
+cv.addEventListener("contextmenu",e=>e.preventDefault());
+$("clear").onclick=()=>letters.forEach(b=>b.glyph.dying=true);
+
+/* ---------- Tilt + shake ---------- */
+const DEBUG=/[?&]debug/.test(location.search);
+const dbg={perm:"-",ori:0,mot:0,b:0,g:0,src:"-"};
+let dbgEl=null;
+if(DEBUG){dbgEl=document.createElement("pre");
+  dbgEl.style.cssText="position:fixed;left:10px;bottom:10px;z-index:9;font:12px/1.4 monospace;background:#fff;border:1px solid #000;padding:8px;pointer-events:none";
+  document.body.appendChild(dbgEl);
+  setInterval(()=>{dbgEl.textContent=`perm: ${dbg.perm}\norientation events: ${dbg.ori}\nmotion events: ${dbg.mot}\nbeta ${dbg.b} gamma ${dbg.g}\ngravity from: ${dbg.src}\ngravity x ${engine.gravity.x.toFixed(2)} y ${engine.gravity.y.toFixed(2)}`},200)}
+
+const screenAngle=()=>(screen.orientation&&typeof screen.orientation.angle==="number")?screen.orientation.angle:(window.orientation||0);
+function setGravity(gx,gy){            // gx,gy in portrait device coords, -1..1
+  const o=screenAngle();
+  if(o===90)[gx,gy]=[gy,-gx];else if(o===-90||o===270)[gx,gy]=[-gy,gx];else if(o===180){gx=-gx;gy=-gy}
+  engine.gravity.x=gx*1.3;engine.gravity.y=gy*1.3;
+}
+let lastOri=0;
+function onTilt(e){
+  if(e.beta==null&&e.gamma==null)return;
+  dbg.ori++;dbg.b=Math.round(e.beta||0);dbg.g=Math.round(e.gamma||0);
+  lastOri=performance.now();dbg.src="orientation";
+  setGravity(Math.sin((e.gamma||0)*Math.PI/180),Math.sin((e.beta||0)*Math.PI/180));
+}
+const isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+let lastShake=0;
+function onMotion(e){
+  dbg.mot++;
+  const g=e.accelerationIncludingGravity,a=e.acceleration;
+  // Fallback tilt: no orientation events for 500ms → use the gravity part of the accelerometer
+  if(g&&g.x!=null&&performance.now()-lastOri>500){
+    const s=isIOS?-1:1;                 // iOS reports the opposite sign
+    setGravity(Math.max(-1,Math.min(1,-s*g.x/9.81)),Math.max(-1,Math.min(1,s*g.y/9.81)));
+    dbg.src="accelerometer";
+  }
+  const m=a&&a.x!=null?Math.hypot(a.x,a.y,a.z):g?Math.abs(Math.hypot(g.x,g.y,g.z)-9.81):0;
+  const now=performance.now();
+  if(m>14&&now-lastShake>300){lastShake=now;
+    const k=Math.min(2,m/14);
+    letters.forEach(b=>Body.applyForce(b,b.position,{x:(Math.random()-.5)*b.mass*.05*k,y:-b.mass*(.03+Math.random()*.04)*k}));
+  }
+}
+let motionOn=false;
+function listen(){if(motionOn)return;motionOn=true;addEventListener("deviceorientation",onTilt);addEventListener("devicemotion",onMotion)}
+/* iOS: ask on a finger lift (counts as a user gesture). One request only; retry on the next tap if it didn't go through. */
+function askMotion(){
+  const DO=window.DeviceOrientationEvent;
+  if(!(DO&&typeof DO.requestPermission==="function")){dbg.perm="not needed";listen();return}
+  let busy=false;
+  const ask=()=>{
+    if(busy||motionOn)return;busy=true;dbg.perm="asking";
+    DO.requestPermission().then(r=>{dbg.perm=r;
+      if(r==="granted"){listen();cv.removeEventListener("touchend",ask)}
+      else if(r==="denied")cv.removeEventListener("touchend",ask);
+    }).catch(err=>{dbg.perm="error: "+(err&&err.name||err)}).finally(()=>busy=false);
+  };
+  cv.addEventListener("touchend",ask);
+}
+addEventListener("keydown",e=>{const g={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+  if(g){engine.gravity.x=g[0];engine.gravity.y=g[1]}});
+
+/* ---------- Loop ---------- */
+let lt=performance.now();
+function frame(now){
+  const dt=Math.min(32,now-lt);lt=now;
+  Engine.update(engine,dt);
+  ctx.clearRect(0,0,W,H);
+  ctx.font=`${fs}px SYM`;ctx.textAlign="left";ctx.textBaseline="alphabetic";
+  letters=letters.filter(b=>{
+    const g=b.glyph;
+    if(g.dying){g.fade-=.06;if(g.fade<=0){Composite.remove(engine.world,b);return false}}
+    if(b.position.y>H*3||b.position.x<-W||b.position.x>W*2){Composite.remove(engine.world,b);return false}
+    ctx.save();ctx.translate(b.position.x,b.position.y);ctx.rotate(b.angle);
+    ctx.globalAlpha=g.fade;ctx.fillStyle="#000";
+    ctx.fillText(g.ch,g.ox,g.oy);ctx.restore();
+    return true;
+  });
+  ctx.globalAlpha=1;
+  requestAnimationFrame(frame);
+}
+addEventListener("resize",()=>{const w=W,h=H;size();makeWalls();
+  if(Math.abs(W-w)>40)letters.forEach(b=>Body.setPosition(b,{x:Math.min(W-20,b.position.x*W/w),y:Math.min(H-20,b.position.y*H/h)}))});
+
+size();init();
+document.fonts.load(`100px SYM`).finally(()=>requestAnimationFrame(frame));
+}
+</script>
+</body>
+</html>
